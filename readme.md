@@ -99,7 +99,7 @@ Static site: Actions fetch Threads data into `data/posts.json`, then publish `pu
 ```text
   Threads API          GitHub Actions           GitHub Pages
        │                     │                        │
-       │  repo secret         │  fetch-posts.mjs       │
+       │  repo secret        │  fetch-posts.mjs       │
        └────────────────────►│  → posts.json          │
                              └──────────► public/ ───► iwjong.github.io/threadframe/
 ```
